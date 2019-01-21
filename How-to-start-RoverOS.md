@@ -12,4 +12,4 @@ For now the RoverOS starts two servers at two different ports. The video server 
 {"type":"navigation_goal", "x":0.5, "y":0.5, "angle":0.5}
 ```
 
-Field `x`, `y` and `angle` are floating point numbers between 0.0 and 1.0. Field `x` and `y` specify a position relative to the bottom left corner of the map. The bottom left corner has coordinate x=0 and y=0, and the top right corner has coordinate x=1 and y=1. Field `angle` specifies the orientation of the pose. Rotate for 360 degrees starting from the right direction, `angle` goes from 0.0 to 1.0.
+Field `x`, `y` and `angle` are floating point numbers between 0.0 and 1.0. Field `x` and `y` specify a position relative to the bottom left corner of the map. The bottom left corner has coordinate x=0 and y=0, and the top right corner has coordinate x=1 and y=1. Field `angle` specifies the orientation of the pose. Rotating for 360 degrees starting from the right direction, `angle` goes from 0.0 to 1.0.
